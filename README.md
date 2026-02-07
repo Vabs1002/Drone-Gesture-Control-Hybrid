@@ -1,5 +1,5 @@
 # Drone-Gesture-Control-Hybrid
-A hybrid CNN + MediaPipe system for real-time drone navigation
+A hybrid CNN + MediaPipe system + facemesh for real-time drone navigation
 
 Epoch 10/10
 114/114 ━━━━━━━━━━━━━━━━━━━━ 48s 417ms/step - accuracy: 0.9879 - loss: 0.0325 - val_accuracy: 0.9989 - val_loss: 0.0042
@@ -68,9 +68,11 @@ In high-stress emergency situations, a pilot’s hands may drop, but their facia
 While your hands navigate, your head movements control the camera of the drone. By tracking head tilt vectors via FaceMesh, the system translates your movement into real-time camera gimbal panning.
 
 
+STOP GESTURE VIDEO https://youtu.be/AFmX-2dgwJg?feature=shared
+
 Epoch 10/10
 114/114 ━━━━━━━━━━━━━━━━━━━━ 48s 417ms/step - accuracy: 0.9879 - loss: 0.0325 - val_accuracy: 0.9989 - val_loss: 0.0042
 
 
-
+m
 youtube demo video : https://youtu.be/F2pN3qNcrKc?si=WrceXafOIvAIZ22g
