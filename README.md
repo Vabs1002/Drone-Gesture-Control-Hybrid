@@ -73,4 +73,4 @@ Epoch 10/10
 
 
 
-youtube demo video : https://youtu.be/oOoHKf0pVRU?si=t8t2j2jG3bf1UgU1
+youtube demo video : https://youtu.be/F2pN3qNcrKc?si=WrceXafOIvAIZ22g
